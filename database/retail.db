@@ -1,0 +1,10 @@
+from sqlalchemy import create_engine
+import os
+
+db_path = r"C:\Users\hp\OneDrive\Documents\ApexPlanetInternship\data\database\retail.db"
+
+engine = create_engine(
+    "sqlite:///" + db_path.replace("\\", "/")
+)
+
+print("Database Connected Successfully!")
